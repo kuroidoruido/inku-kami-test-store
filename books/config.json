@@ -2,5 +2,10 @@
   "username": "Kuroi",
   "auth": {
     "tokenKey": "inku-kami.github.com.pat"
+  },
+  "implicitTags": {
+    "source": "Ma bibliothèque",
+    "bought-state": "neuf",
+    "language": "français"
   }
 }

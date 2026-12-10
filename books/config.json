@@ -26,6 +26,10 @@
       "emprunté": "#f032e6",
       "neuf": "#e6194b",
       "occasion": "#4363d8"
+    },
+    "language": {
+      "english": "#e6194b",
+      "français": "#4363d8"
     }
   }
 }

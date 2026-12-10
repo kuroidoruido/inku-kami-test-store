@@ -12,9 +12,20 @@
     "type": {
       "BD": "#911eb4",
       "biographie": "#469990",
+      "essai": "#9a6324",
       "manga": "#f58231",
-      "roman": "#bfef45",
-      "essai": "#9a6324"
+      "roman": "#bfef45"
+    },
+    "source": {
+      "bibliothèque Trémentines": "#911eb4",
+      "Kindle Scribe": "#ffe119",
+      "Ma bibliothèque": "#4363d8"
+    },
+    "bought-state": {
+      "ebook": "#ffe119",
+      "emprunté": "#f032e6",
+      "neuf": "#e6194b",
+      "occasion": "#4363d8"
     }
   }
 }

@@ -7,5 +7,14 @@
     "source": "Ma bibliothèque",
     "bought-state": "neuf",
     "language": "français"
+  },
+  "colors": {
+    "type": {
+      "BD": "#911eb4",
+      "biographie": "#469990",
+      "manga": "#f58231",
+      "roman": "#bfef45",
+      "essai": "#9a6324"
+    }
   }
 }
